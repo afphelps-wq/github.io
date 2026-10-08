@@ -577,16 +577,20 @@ class Component extends DCLogic {
       ],
       // GitHub projects, shown as cards in the #projects section of index.html
       projects: [
-        { slot: 'Proj 01', img: 'assets/projects/seq2find.png', ph: 'Seq2Find search interface', title: 'Seq2Find', body: 'AI-ranked GEO dataset search. Describe the study you need (assay, organism, tissue, conditions) and get a short ranked list of GEO series with download links. It queries NCBI live, then a language model judges each candidate against the whole request.', stack: 'FastAPI · PostgreSQL · OpenAI · NCBI E-utilities', links: [
+        { slot: 'Proj 01', img: 'assets/projects/inside-dose.png', ph: 'Inside Dose home page', title: 'Inside Dose', body: 'Type in any drug and see what it does inside the body: a rotatable 3D molecule, the proteins it binds, and a 3D body with organs shaded by Human Protein Atlas expression of those targets. Twenty curated drugs add a dose-adjustable concentration curve built from FDA label data and interaction checking across saved drugs. Built for 15-113; educational, not medical advice.', stack: 'React · Vite · three.js · FastAPI · PostgreSQL', links: [
+          { label: 'Live site', href: 'https://afphelps-wq.github.io/Inside-Dose-/' },
+          { label: 'Code', href: 'https://github.com/afphelps-wq/Inside-Dose-' }
+        ] },
+        { slot: 'Proj 02', img: 'assets/projects/seq2find.png', ph: 'Seq2Find search interface', title: 'Seq2Find', body: 'AI-ranked GEO dataset search. Describe the study you need (assay, organism, tissue, conditions) and get a short ranked list of GEO series with download links. It queries NCBI live, then a language model judges each candidate against the whole request.', stack: 'FastAPI · PostgreSQL · OpenAI · NCBI E-utilities', links: [
           { label: 'Live site', href: 'https://afphelps-wq.github.io/seq2find-frontend/' },
           { label: 'Frontend', href: 'https://github.com/afphelps-wq/seq2find-frontend' },
           { label: 'Backend', href: 'https://github.com/afphelps-wq/HW4_Backend' }
         ] },
-        { slot: 'Proj 02', img: 'assets/projects/lane-hopper.png', ph: 'Lane Hopper title screen', title: 'Lane Hopper', body: 'An original low-poly endless lane-crossing game in the spirit of Crossy Road. Procedurally generated roads, rivers and railroads, coins that unlock four animated characters, and original sound and music.', stack: 'JavaScript · Three.js · Vite', links: [
+        { slot: 'Proj 03', img: 'assets/projects/lane-hopper.png', ph: 'Lane Hopper title screen', title: 'Lane Hopper', body: 'An original low-poly endless lane-crossing game in the spirit of Crossy Road. Procedurally generated roads, rivers and railroads, coins that unlock four animated characters, and original sound and music.', stack: 'JavaScript · Three.js · Vite', links: [
           { label: 'Play', href: 'https://afphelps-wq.github.io/crossy-road/' },
           { label: 'Code', href: 'https://github.com/afphelps-wq/crossy-road' }
         ] },
-        { slot: 'Proj 03', img: 'assets/projects/bulk-rnaseq.png', ph: 'Bulk RNA-seq Explorer interface', title: 'Bulk RNA-seq Explorer', body: 'Upload a count matrix, compare two groups of samples, and get differential expression, a volcano plot and pathway enrichment, plus a summary of the strongest genes grounded in PubMed abstracts. Built for 15-113.', stack: 'Python · Flask · g:Profiler · PubMed · OpenAI', links: [
+        { slot: 'Proj 04', img: 'assets/projects/bulk-rnaseq.png', ph: 'Bulk RNA-seq Explorer interface', title: 'Bulk RNA-seq Explorer', body: 'Upload a count matrix, compare two groups of samples, and get differential expression, a volcano plot and pathway enrichment, plus a summary of the strongest genes grounded in PubMed abstracts. Built for 15-113.', stack: 'Python · Flask · g:Profiler · PubMed · OpenAI', links: [
           { label: 'Code', href: 'https://github.com/afphelps-wq/15113-api-project' }
         ] }
       ]
